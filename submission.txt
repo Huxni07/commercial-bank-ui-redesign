@@ -1,0 +1,18 @@
+UI/UX Designer Intern Skill Assessment
+
+Project:
+Commercial Bank Mobile App Login Redesign
+
+Description:
+This project redesigns the login and onboarding experience of the Commercial Bank mobile application using improved UX principles such as better visual hierarchy, accessibility, spacing consistency, and simplified user flow.
+
+Designed Screens:
+1. Login Screen
+2. Sign Up Screen
+3. Forgot Password Screen
+
+Figma Link:
+https://www.figma.com/design/Tmc5XIftNIH3JhoPhHlAO1/Commercial-Bank-Redesign?node-id=2-829&t=ei068mRXtIBavgyo-1
+
+GitHub Repository Link:
+https://github.com/Huxni07/commercial-bank-ui-redesign.git
